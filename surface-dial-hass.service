@@ -1,0 +1,13 @@
+[Unit]
+Description=Surface Dial Home Assistant Volume Controller
+After=bluetooth.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/surface-dial-hass --config /etc/surface-dial-hass/config.toml
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

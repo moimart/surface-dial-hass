@@ -1,0 +1,14 @@
+[homeassistant]
+url = "http://homeassistant.local:8123"
+token = "your_long_lived_access_token_here"
+
+[media_player]
+entity_id = "media_player.living_room"
+# Volume change per dial click (0.0 - 1.0, default: 0.02 = 2%)
+volume_step = 0.02
+
+[dial]
+# Device name to search for (default: "Surface Dial System Multi Axis")
+device_name = "Surface Dial System Multi Axis"
+# Debounce interval in ms for batching rapid rotations (default: 50)
+debounce_ms = 50
